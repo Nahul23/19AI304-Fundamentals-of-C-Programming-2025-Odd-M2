@@ -56,7 +56,34 @@
 ### Step 11:
   Stop
 # Program:
-# Output:
+#include <stdio.h>
+
+int main()
+{
+    float m1, m2, m3, avg;
+
+    printf("Enter three subject marks: ");
+    scanf("%f %f %f", &m1, &m2, &m3);
+
+    avg = (m1 + m2 + m3) / 3;
+
+    printf("Average = %.2f\n", avg);
+
+    if(avg >= 90.0)
+        printf("Grade A");
+    else if(avg >= 80.0)
+        printf("Grade B");
+    else if(avg >= 70.0)
+        printf("Grade C");
+    else if(avg >= 50.0)
+        printf("Grade D");
+    else
+        printf("Fail");
+
+    return 0;
+}
+# Output:<img width="3345" height="1660" alt="WhatsApp Image 2026-12-17 at 11 52 39 AM" src="https://github.com/user-attachments/assets/9a0fe2b0-3b6e-4be5-b891-168142628f67" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +115,21 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
-# Output:
+#include <stdio.h>
+
+int main()
+{
+    int i;
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("15 x %d = %d\n", i, 15 * i);
+    }
+
+    return 0;
+}
+# Output:<img width="3037" height="1562" alt="WhatsApp Image 2026-12-17 at 11 55 48 AM" src="https://github.com/user-attachments/assets/2872c20d-31ee-423a-af05-673212dcda1e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +172,34 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
-# Output:
+#include <stdio.h>
+
+int main()
+{
+    int n, i = 2, flag = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    while(i <= n / 2)
+    {
+        if(n % i == 0)
+        {
+            flag = 1;
+            break;
+        }
+        i++;
+    }
+
+    if(n > 1 && flag == 0)
+        printf("Prime Number");
+    else
+        printf("Not a Prime Number");
+
+    return 0;
+}
+# Output:<img width="3300" height="1808" alt="WhatsApp Image 2026-12-17 at 11 58 56 AM" src="https://github.com/user-attachments/assets/52bdbbd8-e6c5-4f03-9384-86c456cb4e5a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +247,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-# Output:
+#include <stdio.h>
+
+int main()
+{
+    int i, j, n;
+
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    for(i = 1; i <= n; i++)
+    {
+        for(j = 1; j <= i; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+# Output:<img width="3009" height="1414" alt="WhatsApp Image 2026-12-17 at 12 03 14 PM" src="https://github.com/user-attachments/assets/1110f4c7-d6fc-4ad2-ae5e-61b5fe4204f8" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +321,31 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  #Program:
+  #include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 7; i >= 0; i--)
+    {
+        for(j = i; j <= 7; j++)
+            printf("%d ", j);
+
+        printf("0 ");
+
+        for(j = 7; j >= i; j--)
+            printf("%d ", j);
+
+        printf("\n");
+    }
+
+    return 0;
+}
+#Output:<img width="3292" height="1635" alt="WhatsApp Image 2026-12-17 at 12 11 16 PM" src="https://github.com/user-attachments/assets/55e706ad-3108-4d24-8fe2-874cc7108e5a" />
+
+   
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
