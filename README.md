@@ -251,23 +251,34 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 int main()
 {
-    int i, j, n;
+    int i, j;
 
-    printf("Enter n: ");
-    scanf("%d", &n);
-
-    for(i = 1; i <= n; i++)
+    for(i = 1; i <= 5; i++)
     {
-        for(j = 1; j <= i; j++)
+        if(i == 1)
         {
-            printf("%d", j);
+            for(j = 1; j <= 5; j++)
+                printf("%d", j);
         }
+        else if(i == 5)
+        {
+            for(j = 5; j >= 1; j--)
+                printf("%d", j);
+        }
+        else
+        {
+            printf("%d", i);
+            printf("   ");
+            printf("%d", 6 - i);
+        }
+
         printf("\n");
     }
 
     return 0;
 }
-# Output:<img width="3009" height="1414" alt="WhatsApp Image 2026-12-17 at 12 03 14 PM" src="https://github.com/user-attachments/assets/1110f4c7-d6fc-4ad2-ae5e-61b5fe4204f8" />
+# Output:![Uploading WhatsApp Image 2026-12-17 at 12.17.45 PM.jpeg…]()
+
 
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
