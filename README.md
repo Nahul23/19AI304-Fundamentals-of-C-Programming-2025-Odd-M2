@@ -277,7 +277,8 @@ int main()
 
     return 0;
 }
-# Output:![Uploading WhatsApp Image 2026-12-17 at 12.17.45 PM.jpeg…]()
+# Output:<img width="3327" height="1836" alt="WhatsApp Image 2026-12-17 at 12 17 45 PM" src="https://github.com/user-attachments/assets/cf48b3b3-ae2e-43b1-acf7-7f2e2cbf645b" />
+
 
 
 # Result: 
